@@ -4,7 +4,7 @@
 
 </div>
 
-Software engineer building systems and solving problems with code. Currently excited about web scraping projects.
+Engineer building systems and solving problems with code. Currently excited about web scraping projects.
 
 🔭 **Currently working on:** Building software applications and working on a side project - a job scraping system to help people find H1B sponsorship opportunities
 
